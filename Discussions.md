@@ -1,9 +1,21 @@
 Welcome to the dotaservice wiki!
 
-Reward Discussion:
+# Reward Discussion
+## Current Design
+TODO
+## Suggested Design
+To Be Suggested
 
+# Unit Embedding Discussion
+## Current Design
+TODO
+## Suggested Design
+To Be Suggested
 
-Unit Embedding Discussion:
+# Ability Embedding Discussion
 
+## Current Design
+Does Not Exist
 
-Ability Embedding Discussion:
+## Suggested Design
+To Be Suggested
