@@ -13,6 +13,7 @@ Currently rewards are provided for:
 * Enemy Reflection Reward (we get inverse of enemy's reward - I don't think it would work with 5v5 because of how it's summed currently, but haven't tested)
 
 CODE:
+
 `def get_reward(prev_obs, obs, player_id):`
     `"""Get the reward."""`
     `unit_init = get_unit(prev_obs, player_id=player_id)`
